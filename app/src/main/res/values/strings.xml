@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">SlideShow</string>
+    <string name="imageResource">imageResource</string>
+    <string name="next">next</string>
+</resources>
