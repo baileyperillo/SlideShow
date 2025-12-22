@@ -1,7 +1,11 @@
 <resources>
     <string name="app_name">SlideShow</string>
     <string name="imageResource">imageResource</string>
+    <string name="back">back</string>
     <string name="next">next</string>
+    <string name="custom">custom</string>
+
+<!--    used for next assignment-->
     <string name= "slide1"> debut</string>
     <string name= "slide2"> xavier\'s birthday</string>
     <string name= "slide3"> sylus\'s debut</string>
