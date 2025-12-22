@@ -6,19 +6,19 @@
     <string name="custom">custom</string>
 
 <!--    used for next assignment-->
-    <string name= "slide1"> debut</string>
-    <string name= "slide2"> xavier\'s birthday</string>
-    <string name= "slide3"> sylus\'s debut</string>
-    <string name= "slide4"> cat theme</string>
-    <string name= "slide5"> zayne\'s birthday</string>
-    <string name= "slide6"> rafayel\'s birthday</string>
-    <string name= "slide7"> anniversary</string>
-    <string name= "slide8"> caleb debut</string>
-    <string name= "slide9"> catch 22</string>
-    <string name= "slide10"> chinese new year</string>
-    <string name= "slide11"> spring and flowers</string>
-    <string name= "slide12"> wedding</string>
-    <string name= "slide13"> summer</string>
-    <string name= "slide14"> main</string>
+    <string name= "slide1"> Debut</string>
+    <string name= "slide2"> Xavier\'s Birthday</string>
+    <string name= "slide3"> Sylus\'s Debut</string>
+    <string name= "slide4"> Cat Theme</string>
+    <string name= "slide5"> Zayne\'s Birthday</string>
+    <string name= "slide6"> Rafayel\'s Birthday</string>
+    <string name= "slide7"> Anniversary</string>
+    <string name= "slide8"> Caleb Debut</string>
+    <string name= "slide9"> Catch 22</string>
+    <string name= "slide10"> Chinese New Year</string>
+    <string name= "slide11"> Spring and Flowers</string>
+    <string name= "slide12"> wWedding Banner</string>
+    <string name= "slide13"> Summer Banner</string>
+    <string name= "slide14"> Main Game</string>
 
 </resources>

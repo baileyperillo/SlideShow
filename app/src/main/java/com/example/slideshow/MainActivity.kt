@@ -64,9 +64,9 @@ class MainActivity : ComponentActivity() {
             SlideShowTheme {
 
 //                CombinedScreen()
-                SlideShowWithImages(modifier =  Modifier.fillMaxSize()
-                    .wrapContentSize(Alignment.Center))
-
+//                SlideShowWithImages(modifier =  Modifier.fillMaxSize()
+//                    .wrapContentSize(Alignment.Center))
+                SlideshowListApp()
 
 
             }
@@ -193,125 +193,70 @@ fun SlideShowWithImages(modifier: Modifier = Modifier) {
     }
 }
 
-//@Composable
-//fun SlideShowWithImages(modifier: Modifier = Modifier) {
-//    var result by remember { mutableStateOf(1) }
-//    val imageResource = when (result) {
-//        1 -> R.drawable.five_cats
-//        2 -> R.drawable.xavier_img
-//        3 -> R.drawable.zayne_img
-//        4 -> R.drawable.rafayel_img
-//        5 -> R.drawable.sylus_img
-//        else -> R.drawable.caleb_img
-//
-//    }
-//
-//    Column(
-//        modifier = modifier,
-//        horizontalAlignment = Alignment.CenterHorizontally
-//
-//    ) {
-//        Image(
-//            painter = painterResource(imageResource), //change from R.drawable.dice_1 to imageResource
-//            contentDescription = "1"
-//        )
-//        Spacer(modifier = Modifier.height(16.dp))
-//
-//        Row {
-//            //back button
-//            Button(onClick = {
-//                if (result > 1){
-//                    result--
-//                }else{
-//                    result = 6
-//                }
-//            }) {
-//                Text(stringResource(R.string.back))
-//                //result = (1..6).next() }
-//            }
-//
-//            Spacer(modifier = Modifier.width(16.dp))
-//            //next button
-//            Button(onClick = {
-//                if (result <  6){
-//                    result++
-//                }else{
-//                    result = 1
-//                }
-//            }) {
-//                Text(stringResource(R.string.next))
-//                //result = (1..6).next() }
-//            }
-//        }
-//
-//
-//    }
-//}
-//
 
 
+@Composable
+fun SlideshowListApp(){
+    val layoutDirection = LocalLayoutDirection.current
+    Surface(
+        modifier = Modifier
+            .fillMaxSize()
+            .statusBarsPadding()
+            .padding(
+                start = WindowInsets.safeDrawing.asPaddingValues()
+                    .calculateStartPadding(layoutDirection),
+                end = WindowInsets.safeDrawing.asPaddingValues()
+                    .calculateEndPadding(layoutDirection),
+            )
+    ){
+        SlideShowList(
+            slideList = Datasource().loadTeams()
+        )
+    }
+}
 
-//@Composable
-//fun SlideshowListApp(){
-//    val layoutDirection = LocalLayoutDirection.current
-//    Surface(
-//        modifier = Modifier
-//            .fillMaxSize()
-//            .statusBarsPadding()
-//            .padding(
-//                start = WindowInsets.safeDrawing.asPaddingValues()
-//                    .calculateStartPadding(layoutDirection),
-//                end = WindowInsets.safeDrawing.asPaddingValues()
-//                    .calculateEndPadding(layoutDirection),
-//            )
-//    ){
-//        SlideShowList(
-//            slideList = Datasource().loadTeams()
-//        )
-//    }
-//}
-//
-//@Composable
-//fun SlideCard(slide: slides, modifier: Modifier = Modifier){
-//    Card(modifier = modifier) {
-//        Column{
-//            Image(
-//                painter = painterResource(slide.imageResourceId),
-//                contentDescription = stringResource(slide.stringResourceId),
-//                modifier = modifier
-//                    .fillMaxWidth()
-//                    .height(194.dp),
-//                contentScale = ContentScale.Crop
-//
-//            )
-//            Text(
-//                text = LocalContext.current.getString(slide.stringResourceId),
-//                modifier = modifier.padding(16.dp),
-//                style = MaterialTheme.typography.headlineSmall
-//
-//            )
-//        }
-//    }
-//}
-//
-//@Composable
-//fun SlideShowList (slideList: List<slides>, modifier: Modifier = Modifier) {
-//    LazyVerticalGrid(
-//        columns = GridCells.Fixed(2),
-//        verticalArrangement = Arrangement.spacedBy(8.dp),
-//        horizontalArrangement = Arrangement.spacedBy(8.dp),
-//        modifier = modifier
-//    ) {
-//        items(slideList) { slide ->
-//            SlideCard(
-//                slide = slide,
-//                modifier = Modifier.padding(8.dp)
-//            )
-//        }
-//
-//
-//    }
-//}
+@Composable
+fun SlideCard(slide: slides, modifier: Modifier = Modifier){
+    Card(modifier = modifier) {
+        Column{
+            Image(
+                painter = painterResource(slide.imageResourceId),
+                contentDescription = stringResource(slide.stringResourceId),
+                modifier = modifier
+                    .fillMaxWidth()
+                    .height(194.dp)
+                    .width(1000.dp),
+                contentScale = ContentScale.Crop
+
+            )
+            Text(
+                text = LocalContext.current.getString(slide.stringResourceId),
+                modifier = modifier.padding(16.dp),
+                style = MaterialTheme.typography.headlineSmall
+
+            )
+        }
+    }
+}
+
+@Composable
+fun SlideShowList (slideList: List<slides>, modifier: Modifier = Modifier) {
+    LazyVerticalGrid(
+        columns = GridCells.Fixed(2),
+        verticalArrangement = Arrangement.spacedBy(8.dp),
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+        modifier = modifier
+    ) {
+        items(slideList) { slide ->
+            SlideCard(
+                slide = slide,
+                modifier = Modifier.padding(8.dp)
+            )
+        }
+
+
+    }
+}
 
 
 @Preview(showBackground = true)
