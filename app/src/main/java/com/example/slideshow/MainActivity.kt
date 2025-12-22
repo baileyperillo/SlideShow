@@ -54,7 +54,7 @@ class MainActivity : ComponentActivity() {
             SlideShowTheme {
 
                 SlideShowApp()
-                
+
 
 
             }
