@@ -2,4 +2,19 @@
     <string name="app_name">SlideShow</string>
     <string name="imageResource">imageResource</string>
     <string name="next">next</string>
+    <string name= "slide1"> debut</string>
+    <string name= "slide2"> xavier\'s birthday</string>
+    <string name= "slide3"> sylus\'s debut</string>
+    <string name= "slide4"> cat theme</string>
+    <string name= "slide5"> zayne\'s birthday</string>
+    <string name= "slide6"> rafayel\'s birthday</string>
+    <string name= "slide7"> anniversary</string>
+    <string name= "slide8"> caleb debut</string>
+    <string name= "slide9"> catch 22</string>
+    <string name= "slide10"> chinese new year</string>
+    <string name= "slide11"> spring and flowers</string>
+    <string name= "slide12"> wedding</string>
+    <string name= "slide13"> summer</string>
+    <string name= "slide14"> main</string>
+
 </resources>
